@@ -1,0 +1,308 @@
+.indicators__flex{
+    margin-top: 70px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.indicators__box{
+    max-width: 298px;
+    width: 100%;
+}
+
+.indicators__box span{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #5D5A88;
+    display: block;
+    margin-top: 30px;
+}
+.indicators__box p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin-top: 60px;
+    color: #5D5A88;
+}
+
+.indicators__circle{
+    max-width: 218px;
+    width: 100%;
+    height: 218px;
+    background: #0074BC;
+    border-radius: 50%;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+.indicators__liners{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.indicators__liners strong{
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 43px;
+    color: #FFFFFF;
+}
+
+.direct__activites .remains__info {
+    min-height: 471px;
+    padding-top: 155px;
+}
+.direct__activites .remains__info strong{
+    text-align: center;
+    font-size: 26px;
+    line-height: 30px;
+    display: block;
+}
+.direct__activites .remains__info p{
+    text-align: center;
+}
+.remains__info ul{
+    margin-top: 23px;
+    list-style: unset;
+    padding-left: 20px;
+}
+.remains__info ul li{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+.possibil__cnt{
+    margin-top: 56px;
+    position: relative;
+}
+.possibil__fon{
+    position: relative;
+    padding-bottom: 140px;
+}
+.possibil__fon:after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 363px;
+    background-image: url(../img/houses11.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+.technolog__block{
+    margin-top: 80px;
+    position: relative;
+    z-index: 1;
+}
+.technolog__box{
+    display: flex;
+    margin-top: 37px;
+}
+.technolog__photo{
+    max-width: 518px;
+    width: 100%;
+}
+.technolog__photo img{
+    border-radius: 15px 0px 0px 15px;
+    width: 100%;
+    height: 341px;
+    object-fit: cover;
+}
+.technolog__text{
+    border-width: 1px 1px 1px 0px;
+    border-style: solid;
+    border-color: #D4D2E3;
+    border-radius: 0px 15px 15px 0px;
+    max-width: 1210px;
+    width: 100%;
+    padding: 60px;
+}
+.technolog__text strong{
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 32px;
+    color: #5D5A88;
+}
+.technolog__text p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #5D5A88;
+    margin-top: 34px;
+}
+
+@media (max-width: 1599px){
+    .technolog__text {
+        padding: 40px 50px;
+    }
+}
+@media (max-width: 1399px){
+    .direct__activites .remains__info strong {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .remains__info ul li {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .possibil__fon:after {
+        height: 263px;
+    }
+    .technolog__text p {
+        line-height: 28px;
+        margin-top: 18px;
+    }
+    .technolog__text {
+        padding: 30px 50px;
+    }
+}
+@media (max-width: 1299px){
+    .direct__activites .remains__info strong {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .direct__activites .remains__info {
+        min-height: 410px;
+        padding-top: 100px;
+    }
+    .indicators__box span {
+        font-size: 20px;
+        line-height: 26px;
+        margin-top: 20px;
+    }
+    .indicators__box p {
+        font-size: 18px;
+        margin-top: 30px;
+    }
+    .indicators__circle {
+        max-width: 190px;
+        height: 190px;
+        padding: 16px;
+    }
+    .technolog__text strong {
+        font-size: 24px;
+        line-height: 26px;
+    }
+    .technolog__text p {
+        font-size: 16px;
+        line-height: 24px;
+        margin-top: 18px;
+    }
+    .technolog__text {
+        padding: 30px 30px;
+    }
+}
+@media (max-width: 1199px){
+    .technolog__photo {
+        max-width: 430px;
+    }
+    .technolog__photo img {
+        height: 325px;
+    }
+    .technolog__text p {
+        margin-top: 10px;
+    }
+    .technolog__text strong {
+        font-size: 22px;
+    }
+}
+@media (max-width: 991px){
+    .indicators__flex {
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+    .indicators__box {
+        margin-top: 30px;
+    }
+    .indicators__liners strong {
+        font-size: 30px;
+        line-height: 38px;
+    }
+    .possibil__fon:after {
+        height: 190px;
+    }
+    .possibil__fon {
+        padding-bottom: 80px;
+    }
+
+    .technolog__box {
+        margin-top: 25px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .technolog__photo img {
+        height: 300px;
+        border-radius: 15px;
+    }
+    .technolog__text {
+        border-width: 1px;
+        border-radius: 15px;
+        margin-top: 20px;
+        text-align: center;
+    }
+}
+@media (max-width: 760px){
+    .indicators__box {
+        max-width: 245px;
+    }
+    .indicators__box p {
+        font-size: 16px;
+        margin-top: 15px;
+    }
+    .possibil__cnt {
+        margin-top: 35px;
+    }
+    .technolog__block {
+        margin-top: 50px;
+    }
+}
+@media (max-width: 570px){
+    .indicators__flex {
+        justify-content: center;
+        margin-top: 10px;
+
+    }
+    .possibil__fon:after {
+        height: 120px;
+    }
+    .possibil__fon {
+        position: relative;
+        padding-bottom: 50px;
+    }
+
+    .technolog__text {
+        padding: 25px 15px;
+    }
+    .technolog__block {
+        margin-top: 30px;
+    }
+}
+@media (max-width: 370px){
+    .direct__activites .remains__info strong {
+        font-size: 18px;
+    }
+    .direct__activites .remains__info {
+        min-height: 350px;
+        padding-top: 80px;
+    }
+    .indicators__circle {
+        max-width: 165px;
+        height: 165px;
+        padding: 12px;
+    }
+    .indicators__liners strong {
+        font-size: 26px;
+        line-height: 32px;
+    }
+}

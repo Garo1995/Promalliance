@@ -1,0 +1,355 @@
+.our-clients{
+    margin-top: 28px;
+    position: relative;
+}
+.swiper-button-prev, .swiper-button-next{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 10px rgba(64, 71, 94, 0.38);
+    border-radius: 50%;
+    transition: 0.3s;
+    z-index: 9;
+}
+.swiper-button-prev{
+    left: -70px;
+}
+.swiper-button-next{
+    right: -70px;
+}
+.swiper-button-prev:after, .swiper-button-next:after{
+    display: none;
+}
+.our-clients__logo{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.key-projects{
+    position: relative;
+    margin-top: 70px;
+}
+
+.key-projects__info{
+    max-width: 377px;
+    width: 100%;
+    margin: 0 auto;
+}
+.key-projects__photo{
+    width: 100%;
+    min-height: 404px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 30px;
+}
+.projects__bash{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #5D5A88;
+    padding: 8px 20px;
+    width: max-content;
+    background: #E6F3FF;
+    border-radius: 20px;
+}
+.projects__bash_fl{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.key-projects__name{
+    margin-top: 37px;
+    text-align: center;
+}
+.key-projects__name a{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    color: #5D5A88;
+    display: block;
+}
+.key-projects__name p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #9795B5;
+    margin-top: 32px;
+    min-height: 48px;
+}
+.key-projects__name span{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: #5D5A88;
+    display: block;
+    margin-top: 32px;
+}
+.projects-button-prev, .projects-button-next{
+    top: 31%;
+}
+
+.reviews__cnt{
+    position: relative;
+    margin-top: 32px;
+}
+.reviews__slider{
+    padding-top: 25px;
+}
+.reviews__box{
+    background: #FFFFFF;
+    border: 1px solid #D4D2E3;
+    border-radius: 15px;
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.reviews__box:before {
+    content: "";
+    position: absolute;
+    top: -23px;
+    left: 23%;
+    background-image: url(../img/harcak.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 57px;
+    height: 47px;
+}
+.reviews__box:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 1205px;
+    width: 100%;
+    height: 262px;
+    background-image: url(../img/houses11.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 0 0 15px 0;
+}
+
+.reviews__info{
+    position: relative;
+    z-index: 1;
+    max-width: 250px;
+    width: 100%;
+}
+.reviews__user{
+    max-width: 174px;
+    width: 100%;
+    height: 174px;
+    background: #F2F1FA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+.reviews__info span{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #5D5A88;
+    display: block;
+    margin-top: 30px;
+}
+.reviews__info strong{
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: #5D5A88;
+    display: block;
+    margin-top: 30px;
+}
+.reviews__text{
+    position: relative;
+    z-index: 1;
+    margin-left: 32px;
+}
+.reviews__text p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #5D5A88;
+}
+.reviews__text p + p{
+    margin-top: 20px;
+}
+
+.letters__cnt{
+    position: relative;
+    margin-top: 29px;
+}
+.letters__slider{
+    padding: 30px 0;
+}
+.letters__photo{
+    margin: 0 auto;
+    max-width: 363px;
+    width: 100%;
+    display: flex;
+    filter: drop-shadow(0px 4px 15px rgba(93, 90, 136, 0.5));
+    border-radius: 15px;
+}
+.letters__photo img{
+    width: 100%;
+    border-radius: 15px;
+
+}
+
+@media (max-width: 1890px){
+    .swiper-button-prev {
+        left: -10px;
+    }
+    .swiper-button-next {
+        right: -10px;
+    }
+}
+@media (max-width: 1600px){
+    .letters__photo {
+        filter: drop-shadow(0px 4px 9px rgba(93, 90, 136, 0.5));
+    }
+}
+@media (max-width: 1399px){
+    .reviews__box {
+        padding: 50px 40px;
+    }
+    .reviews__text {
+        margin-left: 25px;
+        max-width: 900px;
+        width: 100%;
+    }
+}
+@media (max-width: 1299px){
+    .key-projects__photo {
+        padding: 40px 20px;
+    }
+    .key-projects__name a {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .key-projects__name p {
+        margin-top: 20px;
+    }
+    .key-projects__name span {
+        margin-top: 20px;
+    }
+    .key-projects__name {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 1099px){
+    .swiper-button-prev {
+        left: -5px;
+    }
+    .swiper-button-next {
+        right: -5px;
+    }
+    .reviews__text p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #5D5A88;
+    }
+    .reviews__info span {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    .reviews__info strong {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    .reviews__user {
+        max-width: 150px;
+        height: 150px;
+    }
+    .reviews__box {
+        padding: 40px 30px;
+    }
+    .reviews__info {
+        max-width: 215px;
+    }
+    .key-projects {
+        margin-top: 40px;
+    }
+}
+@media (max-width: 760px){
+    .reviews__box {
+        padding: 40px 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .reviews__box:before{
+        display: none;
+    }
+    .reviews__user {
+        max-width: 135px;
+        height: 135px;
+    }
+    .reviews__info span {
+        font-size: 16px;
+        margin-top: 12px;
+    }
+    .reviews__info strong {
+        font-size: 18px;
+        margin-top: 12px;
+    }
+    .reviews__text {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    .reviews__box:after {
+        height: 160px;
+        border-radius: 0 0 15px 15px;
+    }
+
+}
+@media (max-width: 570px){
+    .key-projects {
+        margin-top: 30px;
+    }
+    .reviews__cnt {
+        margin-top: 10px;
+    }
+    .swiper-button-prev, .swiper-button-next {
+        width: 40px;
+        height: 40px;
+        padding: 9px;
+    }
+    .swiper-button-prev {
+        left: -10px;
+    }
+    .swiper-button-next {
+        right: -10px;
+    }
+    .key-projects__photo {
+        padding: 30px 15px;
+        min-height: 360px;
+    }
+    .letters__photo {
+        max-width: 300px;
+        filter: drop-shadow(0px 4px 10px rgba(93, 90, 136, 0.5));
+    }
+    .projects__bash {
+        padding: 8px 10px;
+    }
+}
+@media (max-width: 370px){
+    .letters__photo {
+        max-width: 264px;
+        filter: drop-shadow(0px 4px 7px rgba(93, 90, 136, 0.5));
+    }
+}

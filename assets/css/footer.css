@@ -1,0 +1,246 @@
+footer{
+    margin-top: 112px;
+}
+.footer__main{
+    padding-bottom: 25px;
+}
+.footer__logo{
+    display: flex;
+}
+.footer__flex{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 32px;
+}
+.footer__info{
+    max-width: 296px;
+    width: 100%;
+}
+.footer__info p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #5D5A88;
+    margin-bottom: 32px;
+}
+.footer__phone{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #5D5A88;
+    margin-top: 19px;
+    display: block;
+}
+.footer__mail{
+    margin-top: 32px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    text-decoration-line: underline;
+    color: #5D5A88;
+    transition: 0.3s;
+}
+.footer__mail:hover{
+    text-decoration-line: unset;
+}
+.site__soc{
+    margin-top: 17px;
+    max-width: 240px;
+    width: 100%;
+}
+.site__soc ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+.site__soc ul li{
+    margin-right: 15px;
+    margin-top: 15px;
+}
+.site__soc ul li a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0673B8;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    transition: 0.3s;
+}
+.site__soc ul li a:hover{
+    background: #075180;
+}
+.footer__menu{
+    margin-left: 32px;
+}
+.footer__menu strong{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    color: #5D5A88;
+}
+.footer__menu ul{
+    margin-top: 24px;
+}
+.footer__menu ul li{
+    margin-top: 15px;
+}
+.footer__menu ul li a{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #5D5A88;
+    transition: 0.3s;
+    position: relative;
+}
+.footer__menu + .footer__menu ul li a{
+    font-size: 14px;
+    line-height: 17px;
+}
+.footer__menu ul li a:after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1px;
+    background: #5D5A88;
+    transition: 0.3s;
+}
+.footer__menu ul li a:hover:after{
+    width: 100%;
+}
+.footer__form{
+    max-width: 409px;
+    width: 100%;
+    margin-left: 30px;
+}
+.payers ul{
+    display: flex;
+    align-items: center;
+}
+.payers ul li{
+    display: flex;
+}
+.payers ul li + li{
+    margin-left: 32px;
+}
+.footer__cnt{
+    margin-top: 56px;
+}
+.footer__inp{
+    max-width: 409px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+.footer__inp label{
+    display: flex;
+    width: 100%;
+}
+.footer__inp label input{
+    padding: 10px 24px;
+    width: 100%;
+    height: 66px;
+    background: #F2F1FA;
+    border-radius: 50px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    color: #5D5A88;
+}
+.footer__inp label input::placeholder{
+    color: #9795B5;
+}
+.footer__cnt button{
+    width: 100%;
+}
+.footer__btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 36px;
+}
+.footer__politic{
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+}
+.footer__politic a{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: #5D5A88;
+}
+
+
+@media (max-width: 1599px){
+    .footer__form {
+        max-width: 340px;
+        margin-left: 10px;
+    }
+    .footer__menu {
+        margin-left: 10px;
+    }
+    .footer__info {
+        max-width: 260px;
+    }
+    .payers ul li + li {
+        margin-left: 20px;
+    }
+}
+@media (max-width: 1399px){
+    .footer__flex {
+        flex-wrap: wrap;
+    }
+    .footer__form {
+        max-width: 410px;
+        margin-left: 0;
+        margin-top: 35px;
+    }
+    .footer__cnt {
+        margin-top: 40px;
+    }
+
+}
+@media (max-width: 991px){
+    .footer__flex {
+        flex-direction: column;
+    }
+    .footer__menu {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .footer__menu ul {
+        margin-top: 14px;
+    }
+    .footer__inp label input {
+        height: 56px;
+    }
+}
+@media (max-width: 760px){
+    footer {
+        margin-top: 60px;
+    }
+}
+@media (max-width: 570px){
+    .footer__btn {
+        margin-top: 4px;
+        flex-direction: column;
+    }
+    .footer__btn button{
+        margin-top: 15px;
+    }
+    .footer__politic {
+        margin-top: 30px;
+        text-align: center;
+    }
+    .payers ul li + li {
+        margin-left: 14px;
+    }
+    .footer__inp label input {
+        height: 50px;
+    }
+}

@@ -1,0 +1,415 @@
+.remains__tit h3{
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 48px;
+    text-align: center;
+    color: #5D5A88;
+}
+.remains__wrap{
+    margin-top: 56px;
+    display: flex;
+    justify-content: space-between;
+}
+.remains__box{
+    width: 32%;
+}
+.remains__info{
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    border-radius: 15px;
+    min-height: 427px;
+    padding: 82px 50px;
+}
+.remains__info strong{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+.remains__info p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    color: #FFFFFF;
+    margin-top: 40px;
+}
+.remains__ram{
+    margin-top: 56px;
+}
+.remains__cnt{
+    margin-top: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 78px;
+    background: #FFFFFF;
+    border: 1px solid #D4D2E3;
+    border-radius: 15px;
+    position: relative;
+}
+.remains__cnt:after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 1205px;
+    width: 100%;
+    height: 262px;
+    background-image: url('../img/houses11.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 0 0 15px 0;
+
+}
+.remains__cnt img{
+    max-width: 169px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+.remains__cnt p{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 48px;
+    color: #5D5A88;
+    margin-left: 50px;
+    position: relative;
+    z-index: 1;
+}
+
+.department__cnt{
+    max-width: 470px;
+    width: 100%;
+}
+.department__cnt p{
+    max-width: 370px;
+    width: 100%;
+}
+.department__cnt small{
+    display: block;
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #FFFFFF;
+}
+.department__cont{
+    margin-top: 24px;
+}
+.team__phone{
+    display: inline-block;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+.team__phone + .team__phone{
+    margin-left: 37px;
+}
+.back-call, .team__mail{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    text-decoration-line: underline;
+    color: #FFFFFF;
+    margin-top: 12px;
+    display: block;
+}
+.department__soc{
+    margin-top: 39px;
+}
+.department__soc ul{
+    display: flex;
+    align-items: center;
+}
+.department__soc ul li{
+    margin-right: 15px;
+}
+.department__soc ul li a{
+    background: #FFFFFF;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.department__soc ul li a svg path{
+    fill: #0673B8;
+}
+
+.block-news__main h3{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 46px;
+    text-align: center;
+    color: #5D5A88;
+}
+.block-news__wrap{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 57px -15px 0;
+}
+.block-news__box{
+    width: 25%;
+    padding: 0 15px;
+}
+.block-news__info{
+    width: 100%;
+}
+.block-news__photo{
+    width: 100%;
+    display: flex;
+}
+.block-news__photo img{
+    border-radius: 15px;
+    width: 100%;
+}
+.block-news__name{
+    display: block;
+    margin-top: 44px;
+    min-height: 96px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #5D5A88;
+}
+.block-news__info span{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    color: #5D5A88;
+    margin-top: 38px;
+    display: block;
+}
+
+@media (max-width: 1800px){
+    .block-news__wrap {
+        margin: 57px -12px 0;
+    }
+    .block-news__box {
+        padding: 0 12px;
+    }
+    .remains__info {
+        padding: 60px 20px;
+    }
+    .remains__info p {
+        margin-top: 20px;
+    }
+}
+@media (max-width: 1399px){
+    .remains__tit h3 {
+        font-size: 34px;
+        line-height: 44px;
+    }
+    .remains__wrap {
+        margin-top: 35px;
+    }
+    .remains__box {
+        width: 32.5%;
+    }
+    .remains__info strong {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .remains__info p {
+        font-size: 16px;
+    }
+    .remains__cnt p {
+        font-size: 26px;
+        line-height: 40px;
+    }
+    .remains__cnt {
+        margin-top: 50px;
+        padding: 60px 40px;
+    }
+    .block-news__name {
+        margin-top: 30px;
+        font-size: 22px;
+        line-height: 30px;
+    }
+    .block-news__wrap {
+        margin: 40px -8px 0;
+    }
+    .block-news__box {
+        padding: 0 8px;
+    }
+}
+@media (max-width: 1299px){
+    .remains__tit h3 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    .remains__info strong {
+        font-size: 20px;
+    }
+    .remains__info {
+        padding: 40px 15px;
+    }
+    .remains__cnt p {
+        font-size: 24px;
+        line-height: 34px;
+        margin-left: 40px;
+    }
+    .block-news__box {
+        width: 33.333333%;
+        padding: 10px 8px 16px;
+    }
+    .block-news__wrap {
+        margin: 30px -8px 0;
+    }
+    .block-news__info span {
+        margin-top: 20px;
+    }
+    .block-news__name {
+        font-size: 20px;
+        line-height: 26px;
+        font-weight: 500;
+    }
+}
+@media (max-width: 1199px){
+    .remains__wrap {
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .remains__box {
+        width: 49%;
+        margin-top: 20px;
+    }
+    .remains__tit h3 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+    .remains__cnt p {
+        font-size: 22px;
+        line-height: 32px;
+        margin-left: 30px;
+    }
+    .remains__cnt img {
+        max-width: 130px;
+    }
+    .remains__cnt {
+        margin-top: 40px;
+        padding: 50px 20px;
+    }
+    .remains__cnt:after {
+        max-width: 830px;
+        height: 155px;
+    }
+
+}
+@media (max-width: 991px){
+    .remains__info {
+        padding: 40px 15px 20px;
+        min-height: 400px;
+    }
+    .remains__cnt p {
+        font-size: 20px;
+        line-height: 26px;
+        margin-left: 20px;
+    }
+    .department__soc {
+        margin-top: 25px;
+    }
+    .block-news__box {
+        width: 50%;
+        padding: 10px 8px 16px;
+
+    }
+    .block-news__name {
+        margin-top: 30px;
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .block-news__info span {
+        font-size: 18px;
+        line-height: 24px;
+        margin-top: 10px;
+    }
+    .block-news__name {
+        margin-top: 20px;
+        font-size: 18px;
+        line-height: 24px;
+    }
+}
+@media (max-width: 760px){
+    .remains__tit h3 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    .remains__box {
+        width: 100%;
+        margin-top: 20px;
+    }
+    .remains__cnt p {
+        font-size: 16px;
+        line-height: 24px;
+        margin-left: 20px;
+    }
+    .remains__cnt {
+        padding: 35px 15px;
+    }
+    .remains__cnt:after {
+        max-width: 460px;
+        height: 110px;
+    }
+    .remains__cnt img {
+        max-width: 100px;
+    }
+    .block-news__name {
+        margin-top: 20px;
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 500;
+    }
+    .block-news__main h3 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+    .block-news__box {
+        width: 100%;
+        padding: 10px 8px 16px;
+    }
+    .block-news__name {
+        min-height: 85px;
+    }
+}
+
+@media (max-width: 570px){
+    .remains__tit h3 {
+        font-size: 22px;
+        line-height: 32px;
+    }
+    .remains__info p {
+        margin-top: 12px;
+    }
+    .remains__cnt:after {
+        height: 87px;
+        border-radius: 0 0 15px 15px;
+    }
+    .remains__cnt {
+        margin-top: 30px;
+        padding: 30px 15px;
+        flex-direction: column;
+    }
+    .remains__cnt p {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    .department__cnt small {
+        margin-top: 12px;
+    }
+    .team__phone {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .team__phone + .team__phone {
+        margin-left: 15px;
+    }
+    .block-news__main h3 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+}
